@@ -53,21 +53,21 @@ export const education = [
     institution: "Mewar University",
     location: "Rajasthan, India",
     date: "2019 – 2021",
-    details: "First Division with Distinction; CGPA: 8.92/10 (original transcript scale).",
+    details: "First Division with Distinction; GPA: 3.96/4.0 (undergraduate-level coursework), 4.00/4.0 (graduate-level coursework).",
   },
   {
     degree: "B.Sc. in Computer Science",
     institution: "Bayero University Kano (BUK)",
     location: "Kano, Nigeria",
     date: "2015 – 2019",
-    details: "First Class Honors; CGPA: 4.77/5.00 (original transcript scale).",
+    details: "First Class Honors; GPA: 3.80/4.0.",
   },
   {
     degree: "National Diploma in Computer Science",
     institution: "Jigawa State Institute of Information Technology",
     location: "Kazaure, Nigeria",
     date: "2013 – 2015",
-    details: "Distinction; GPA: 3.65/4.0. U.S. equivalent per ECE evaluation: associate degree.",
+    details: "Distinction; GPA: 3.64/4.0.",
   },
 ];
 
