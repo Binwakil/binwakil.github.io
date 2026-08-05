@@ -13,32 +13,35 @@ import { SkillsSection } from "./components/SkillsSection";
 import { Footer } from "./components/Footer";
 import { BackToTop } from "./components/BackToTop";
 import { ScrollReveal } from "./components/ScrollReveal";
+import { CVPreviewProvider } from "./components/CVPreview";
 import { contact } from "./data/profile";
 
 function Portfolio() {
   return (
-    <div className="bg-white text-gray-800 font-sans min-h-screen flex flex-col dark:bg-gray-950 dark:text-gray-200 transition-colors">
-      <SEO
-        title={`${contact.name} | AI Researcher | Portfolio`}
-        description="Personal portfolio of Almustapha Wakili, a Ph.D. candidate at Towson University specializing in trustworthy AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security."
-      />
-      <Header />
-      <main className="container mx-auto max-w-4xl px-6 md:px-8 py-8 flex-1">
-        <Hero />
-        <ResearchSection />
-        <PublicationsSection />
-        <ExperienceSection />
-        <TeachingSection />
-        <NewsSection />
-        <EducationSection />
-        <ProjectsSection />
-        <AwardsSection />
-        <SkillsSection />
-      </main>
-      <Footer />
-      <BackToTop />
-      <ScrollReveal />
-    </div>
+    <CVPreviewProvider>
+      <div className="bg-white text-gray-800 font-sans min-h-screen flex flex-col dark:bg-gray-950 dark:text-gray-200 transition-colors">
+        <SEO
+          title={`${contact.name} | AI Researcher | Portfolio`}
+          description="Personal portfolio of Almustapha Wakili, a Ph.D. candidate at Towson University specializing in trustworthy AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security."
+        />
+        <Header />
+        <main className="container mx-auto max-w-4xl px-6 md:px-8 py-8 flex-1">
+          <Hero />
+          <ResearchSection />
+          <PublicationsSection />
+          <ExperienceSection />
+          <TeachingSection />
+          <NewsSection />
+          <EducationSection />
+          <ProjectsSection />
+          <AwardsSection />
+          <SkillsSection />
+        </main>
+        <Footer />
+        <BackToTop />
+        <ScrollReveal />
+      </div>
+    </CVPreviewProvider>
   );
 }
 

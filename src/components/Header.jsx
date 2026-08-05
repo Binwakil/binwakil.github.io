@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { contact } from "../data/profile";
 import { GithubIcon, LinkedinIcon, GoogleScholarIcon, OrcidIcon, EmailIcon, CVIcon, MenuIcon, CloseIcon } from "./Icons";
 import { ThemeToggle } from "./ThemeToggle";
+import { useCVPreview } from "./CVPreview";
 
 const navItems = [
   { id: "about", label: "About" },
@@ -39,6 +40,7 @@ const useActiveSection = () => {
 export const Header = () => {
   const active = useActiveSection();
   const [menuOpen, setMenuOpen] = useState(false);
+  const openCVPreview = useCVPreview();
 
   return (
     <header className="border-b border-gray-200 bg-white/80 backdrop-blur sticky top-0 z-30 dark:border-gray-800 dark:bg-gray-950/80">
@@ -65,9 +67,13 @@ export const Header = () => {
                 </li>
               ))}
               <li>
-                <a href={contact.cvFile} download className="font-medium text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400">
+                <button
+                  type="button"
+                  onClick={openCVPreview}
+                  className="font-medium text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+                >
                   CV
-                </a>
+                </button>
               </li>
             </ul>
           </nav>
@@ -102,9 +108,16 @@ export const Header = () => {
               </li>
             ))}
             <li>
-              <a href={contact.cvFile} download className="font-medium text-gray-600 dark:text-gray-400">
+              <button
+                type="button"
+                onClick={() => {
+                  setMenuOpen(false);
+                  openCVPreview();
+                }}
+                className="font-medium text-gray-600 dark:text-gray-400"
+              >
                 CV (PDF)
-              </a>
+              </button>
             </li>
           </ul>
         </nav>
@@ -113,42 +126,46 @@ export const Header = () => {
   );
 };
 
-export const Hero = () => (
-  <section id="about" className="mb-14 scroll-mt-24 pt-4">
-    <div className="flex flex-col-reverse sm:flex-row items-start justify-between gap-6">
-      <div>
-        <h1 className="text-4xl font-bold text-gray-900 dark:text-white">{contact.name}</h1>
-        <p className="text-lg text-gray-600 mt-1 dark:text-gray-400">
-          {contact.role} at {contact.institution}
-        </p>
-        <p className="mt-4 text-gray-700 leading-relaxed max-w-2xl dark:text-gray-300">{contact.tagline}</p>
+export const Hero = () => {
+  const openCVPreview = useCVPreview();
 
-        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500 dark:text-gray-400">
-          <a href={contact.scholar} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
-            <GoogleScholarIcon className="mr-1.5" /> Google Scholar
-          </a>
-          <a href={contact.orcid} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
-            <OrcidIcon className="mr-1.5" /> ORCID
-          </a>
-          <a href={contact.github} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
-            <GithubIcon className="mr-1.5" /> GitHub
-          </a>
-          <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
-            <LinkedinIcon className="mr-1.5" /> LinkedIn
-          </a>
-          <a href={`mailto:${contact.email}`} className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
-            <EmailIcon className="mr-1.5" /> Email
-          </a>
-          <a href={contact.cvFile} download className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
-            <CVIcon className="mr-1.5" /> CV (PDF)
-          </a>
+  return (
+    <section id="about" className="mb-14 scroll-mt-24 pt-4">
+      <div className="flex flex-col-reverse sm:flex-row items-start justify-between gap-6">
+        <div>
+          <h1 className="text-4xl font-bold text-gray-900 dark:text-white">{contact.name}</h1>
+          <p className="text-lg text-gray-600 mt-1 dark:text-gray-400">
+            {contact.role} at {contact.institution}
+          </p>
+          <p className="mt-4 text-gray-700 leading-relaxed max-w-2xl dark:text-gray-300">{contact.tagline}</p>
+
+          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-500 dark:text-gray-400">
+            <a href={contact.scholar} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
+              <GoogleScholarIcon className="mr-1.5" /> Google Scholar
+            </a>
+            <a href={contact.orcid} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
+              <OrcidIcon className="mr-1.5" /> ORCID
+            </a>
+            <a href={contact.github} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
+              <GithubIcon className="mr-1.5" /> GitHub
+            </a>
+            <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
+              <LinkedinIcon className="mr-1.5" /> LinkedIn
+            </a>
+            <a href={`mailto:${contact.email}`} className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
+              <EmailIcon className="mr-1.5" /> Email
+            </a>
+            <button type="button" onClick={openCVPreview} className="flex items-center hover:text-blue-600 dark:hover:text-blue-400">
+              <CVIcon className="mr-1.5" /> CV (PDF)
+            </button>
+          </div>
         </div>
+        <img
+          src="/profile-photo.jpg"
+          alt={contact.name}
+          className="rounded-full w-32 h-32 sm:w-44 sm:h-44 object-cover ring-4 ring-white shadow-lg border border-gray-200 dark:border-gray-800 dark:ring-gray-900 flex-shrink-0"
+        />
       </div>
-      <img
-        src="/profile-photo.jpg"
-        alt={contact.name}
-        className="rounded-full w-32 h-32 sm:w-44 sm:h-44 object-cover ring-4 ring-white shadow-lg border border-gray-200 dark:border-gray-800 dark:ring-gray-900 flex-shrink-0"
-      />
-    </div>
-  </section>
-);
+    </section>
+  );
+};
