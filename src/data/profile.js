@@ -88,21 +88,21 @@ export const researchExperience = [
     place: "Bayero University, Kano",
     location: "Nigeria",
     date: "Dec. 2022 – Jan. 2024",
-    points: ["Supervising undergraduate projects combining applied machine learning and software engineering with local research needs."],
+    points: ["Directed undergraduate capstone projects applying machine learning and software engineering to problems drawn from local industry and research needs, mentoring student teams from proposal through final defense."],
   },
   {
     role: "Assistant Lecturer",
     place: "JS Institute of Information Technology, Kazaure",
     location: "Nigeria",
     date: "Dec. 2021 – Dec. 2022",
-    points: ["Supervised student projects in computer science and software engineering."],
+    points: ["Directed and evaluated final-year student projects in computer science and software engineering, guiding teams from initial proposal through implementation and defense."],
   },
   {
     role: "Master's Student Researcher",
     place: "Mewar University",
     location: "India",
     date: "2019 – 2021",
-    points: ["Completed thesis work in machine learning and software engineering, with early publications on climate-change communication, agile QA, and educational data mining."],
+    points: ["Conducted graduate thesis research in machine learning and software engineering, resulting in three peer-reviewed publications on climate-change communication, agile quality assurance, and educational data mining."],
   },
 ];
 
