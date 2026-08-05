@@ -48,7 +48,7 @@ export const TeachingSection = () => (
         <li key={index}>
           <span className="font-medium text-gray-800 dark:text-gray-100">{item.outlet}</span>{" "}
           <span className="text-gray-500 font-mono text-sm dark:text-gray-500">({item.date})</span>
-          {item.details ? ` — ${item.details}` : ""}
+          {item.details ? `. ${item.details}` : ""}
         </li>
       ))}
     </ul>

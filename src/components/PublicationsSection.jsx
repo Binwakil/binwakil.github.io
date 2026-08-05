@@ -75,7 +75,7 @@ const PublicationItem = ({ pub }) => {
       </p>
       <p className="text-sm text-gray-600 mt-1 italic dark:text-gray-400">
         {pub.venue}, {pub.year}
-        {pub.status && ` — ${pub.status}`}
+        {pub.status && `. ${pub.status}`}
       </p>
       <div className="mt-2 flex flex-wrap items-center gap-3 text-xs">
         {pub.tags.map((tag) => (

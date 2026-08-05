@@ -3,7 +3,7 @@ export const contact = {
   role: "Ph.D. Candidate, Computer and Information Technology",
   institution: "Towson University",
   tagline:
-    "Building trustworthy, privacy-preserving AI for smart and connected health — from WiFi sensing to medical imaging to IoMT security.",
+    "Building trustworthy, privacy-preserving AI for smart and connected health: from WiFi sensing to medical imaging to IoMT security.",
   email: "awakili@towson.edu",
   github: "https://github.com/Binwakil",
   linkedin: "https://www.linkedin.com/in/binwakili/",
@@ -23,7 +23,7 @@ export const researchPillars = [
   {
     title: "Medical Imaging & Federated Learning",
     description:
-      "Hybrid CNN/Vision Transformer models for brain tumor segmentation, digital-twin-enabled federated learning, and vision-language approaches to clinical reasoning — aimed at privacy-preserving, multi-institutional medical AI.",
+      "Hybrid CNN/Vision Transformer models for brain tumor segmentation, digital-twin-enabled federated learning, and vision-language approaches to clinical reasoning, aimed at privacy-preserving, multi-institutional medical AI.",
     tag: "medical-imaging",
   },
   {
@@ -196,7 +196,7 @@ export const awards = [
   { name: "Summer Research Fellowship ($5,000/year)", institution: "Towson University", date: "Awarded annually" },
   { name: "Professional Development / Travel Fund Award", institution: "Towson University", date: "2025" },
   { name: "Kwankwasiyya Development Foundation Master's Scholarship", institution: "Kano State, Nigeria", date: "2019 – 2021" },
-  { name: "Mewar University Tech Expo — Participation, Excellent Performance", institution: "Mewar University", date: "2020" },
+  { name: "Mewar University Tech Expo: Participation, Excellent Performance", institution: "Mewar University", date: "2020" },
 ];
 
 export const memberships = [
@@ -222,7 +222,7 @@ export const skills = {
 
 export const projects = [
   {
-    title: "TwinSegNet — Digital Twin-Enabled Federated Brain Tumor Segmentation",
+    title: "TwinSegNet: Digital Twin-Enabled Federated Brain Tumor Segmentation",
     stack: "PyTorch, Federated Learning, CNN + ViT",
     date: "2025",
     points: ["Privacy-preserving, multi-institutional brain tumor segmentation combining digital twins with federated learning."],

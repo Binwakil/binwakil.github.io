@@ -124,7 +124,7 @@ export const publications = [
     tags: ["wifi-sensing"],
     title: "Evaluating BiLSTM and CNN+GRU Approaches for Human Activity Recognition Using WiFi CSI Data",
     authors: "Wakili, A. A., Asaju, B. J., Jung, W.",
-    venue: "IEEE/ACIS SERA — oral presentation, Las Vegas, NV",
+    venue: "IEEE/ACIS SERA, oral presentation, Las Vegas, NV",
     year: 2025,
     selected: true,
   },

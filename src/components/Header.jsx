@@ -119,7 +119,7 @@ export const Hero = () => (
       <div>
         <h1 className="text-4xl font-bold text-gray-900 dark:text-white">{contact.name}</h1>
         <p className="text-lg text-gray-600 mt-1 dark:text-gray-400">
-          {contact.role} — {contact.institution}
+          {contact.role} at {contact.institution}
         </p>
         <p className="mt-4 text-gray-700 leading-relaxed max-w-2xl dark:text-gray-300">{contact.tagline}</p>
 

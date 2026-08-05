@@ -20,7 +20,7 @@ export const AwardsSection = () => (
     <ul className="space-y-2 text-gray-700 dark:text-gray-300">
       {memberships.map((item, index) => (
         <li key={index}>
-          <span className="font-medium text-gray-800 dark:text-gray-100">{item.org}</span> — {item.role}{" "}
+          <span className="font-medium text-gray-800 dark:text-gray-100">{item.org}</span>, {item.role}{" "}
           <span className="text-gray-500 font-mono text-sm dark:text-gray-500">(since {item.since})</span>
         </li>
       ))}
