@@ -1,10 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
+    <meta name="theme-color" content="#030712" />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("theme");
+        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      })();
+    </script>
+
     <!-- SEO Meta Tags -->
     <title>Almustapha Wakili | AI Researcher | Portfolio</title>
     <meta name="description" content="Personal portfolio of Almustapha Wakili, a Ph.D. candidate at Towson University specializing in AI for health, non-invasive monitoring, medical imaging, and IoMT security." />
@@ -49,8 +57,8 @@
         "https://github.com/Binwakil",
         "https://scholar.google.com/citations?user=Yt2DrTYAAAAJ&hl=en"
       ],
-      "email": "mailto:awakili@towson.com",
-      "description": "AI researcher specializing in Smart and Connected Health with a strong record of peer-reviewed publications, contributing original advances in non-invasive health monitoring, medical imaging, and IoMT security."
+      "email": "mailto:awakili@towson.edu",
+      "description": "Ph.D. candidate in Information Technology at Towson University building trustworthy, privacy-preserving AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security."
     }
     </script>
 

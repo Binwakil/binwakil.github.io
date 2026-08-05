@@ -1,0 +1,15 @@
+export const news = [
+  { date: "2026", text: "Refreshed this website's design: dark mode, scroll-aware navigation, and a clearer publications layout." },
+  { date: "2026", text: "TumorVisNet (brain tumor segmentation) and \"Cybersecurity for Internet of Medical Vehicles (IoMV)\" published in the proceedings of IEEE/ACIS SERA 2026." },
+  { date: "2026", text: "SecShield (privacy-preserved federated learning for zero-day malware detection) and TrustTwinCSI (digital-twin personalization for WiFi CSI respiratory monitoring) presented at ICCCN 2026, Honolulu, HI." },
+  { date: "2026", text: "LesionSpeak (brain MRI report generation) and FedLesionSpeak (federated extension) submitted for review to Smart Health (Elsevier) and IEEE JBHI, respectively." },
+  { date: "2025 – Present", text: "Lead Organizer, Google Developer Groups (GDG) on Campus, Towson University." },
+  { date: "2025", text: "TumorVisNet poster accepted for an AACR Special Conference." },
+  { date: "2025", text: "“Safeguarding Smart Inhaler Devices and Patient Privacy” published at ICCWS 2025." },
+  { date: "2025", text: "“Breath as a Biomarker” survey published in Smart Health (Elsevier)." },
+  { date: "2025", text: "“Advancing ML Strategies for Power Consumption-Based IoT Botnet Detection” published in Sensors." },
+  { date: "2025", text: "“Detecting SARS-CoV-2 in CT Scans Using Vision Transformer and Graph Neural Network” published in Algorithms." },
+  { date: "2025", text: "Oral presentation, “Evaluating BiLSTM and CNN+GRU Approaches for WiFi CSI-Based Human Activity Recognition,” IEEE/ACIS SERA, Las Vegas, NV." },
+  { date: "2025", text: "Co-authored African wildlife image classification paper published in the Deep Learning Indaba 2025 Research Track (PMLR 302)." },
+  { date: "2024", text: "Began Ph.D. in Information Technology at Towson University, joining the Smart Cities Lab." },
+];
