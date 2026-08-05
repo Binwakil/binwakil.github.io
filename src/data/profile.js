@@ -23,7 +23,7 @@ export const researchPillars = [
   {
     title: "Medical Imaging & Federated Learning",
     description:
-      "Hybrid CNN/Vision Transformer models for brain tumor segmentation, digital-twin-enabled federated learning, and vision-language approaches to clinical reasoning, aimed at privacy-preserving, multi-institutional medical AI.",
+      "Privacy-preserving, multi-institutional medical AI: hybrid CNN/Vision Transformer models for brain tumor segmentation, digital-twin-enabled federated learning, and vision-language approaches to clinical reasoning.",
     tag: "medical-imaging",
   },
   {
