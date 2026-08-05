@@ -2,7 +2,9 @@
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/jpeg" href="/profile-photo.jpg" />
+    <link rel="apple-touch-icon" href="/profile-photo.jpg" />
+    <link rel="manifest" href="/manifest.json" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#030712" />
     <script>
@@ -14,51 +16,114 @@
     </script>
 
     <!-- SEO Meta Tags -->
-    <title>Almustapha Wakili | AI Researcher | Portfolio</title>
-    <meta name="description" content="Personal portfolio of Almustapha Wakili, a Ph.D. candidate at Towson University specializing in AI for health, non-invasive monitoring, medical imaging, and IoMT security." />
+    <title>Almustapha Wakili | AI Researcher, Smart Health & Trustworthy AI | Towson University</title>
+    <meta name="description" content="Almustapha (Abdullahi) Wakili is a Ph.D. candidate in Computer and Information Technology at Towson University, researching trustworthy AI for smart and connected health: WiFi CSI sensing, federated medical imaging, digital twins, and IoMT security. Publications, CV, and contact." />
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Almustapha Wakili">
-    <meta name="keywords" content="Almustapha Wakili, AI Researcher, PhD Candidate, Towson University, Smart Health, IoMT Security, Medical Imaging, React, Portfolio">
+    <meta name="keywords" content="Almustapha Wakili, Almustapha Abdullahi Wakili, Wakili A. A., Towson University PhD, WiFi CSI sensing, contactless health monitoring, federated learning, digital twin, brain tumor segmentation, medical imaging AI, IoMT security, IoT botnet detection, trustworthy AI, vision-language models, Smart Cities Lab">
     <link rel="canonical" href="https://binwakil.github.io/" />
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="profile">
     <meta property="og:url" content="https://binwakil.github.io/">
-    <meta property="og:title" content="Almustapha Wakili | AI Researcher | Portfolio">
-    <meta property="og:description" content="Personal portfolio of Almustapha Wakili, a Ph.D. candidate specializing in AI for health.">
+    <meta property="og:site_name" content="Almustapha Wakili">
+    <meta property="og:title" content="Almustapha Wakili | AI Researcher, Smart Health & Trustworthy AI">
+    <meta property="og:description" content="Ph.D. candidate at Towson University researching trustworthy AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security. Publications, CV, and contact.">
     <meta property="og:image" content="https://binwakil.github.io/profile-photo.jpg">
-    
+    <meta property="profile:first_name" content="Almustapha">
+    <meta property="profile:last_name" content="Wakili">
+
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://binwakil.github.io/">
-    <meta property="twitter:title" content="Almustapha Wakili | AI Researcher | Portfolio">
-    <meta property="twitter:description" content="Personal portfolio of Almustapha Wakili, a Ph.D. candidate specializing in AI for health.">
+    <meta property="twitter:title" content="Almustapha Wakili | AI Researcher, Smart Health & Trustworthy AI">
+    <meta property="twitter:description" content="Ph.D. candidate at Towson University researching trustworthy AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security.">
     <meta property="twitter:image" content="https://binwakil.github.io/profile-photo.jpg">
 
-    <!-- JSON-LD Structured Data -->
+    <!-- JSON-LD Structured Data: Person -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://binwakil.github.io/#person",
       "name": "Almustapha Wakili",
+      "givenName": "Almustapha",
+      "familyName": "Wakili",
+      "alternateName": ["Almustapha Abdullahi Wakili", "Almustapha A. Wakili", "Wakili A. A.", "A. A. Wakili"],
       "url": "https://binwakil.github.io/",
+      "mainEntityOfPage": "https://binwakil.github.io/",
       "image": "https://binwakil.github.io/profile-photo.jpg",
-      "jobTitle": "AI Researcher",
+      "jobTitle": "Ph.D. Candidate, Computer and Information Technology",
       "worksFor": {
-        "@type": "Organization",
-        "name": "Towson University"
+        "@type": "CollegeOrUniversity",
+        "name": "Towson University",
+        "department": { "@type": "Organization", "name": "Smart Cities Lab" }
       },
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Towson University" },
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "Towson University" },
         { "@type": "CollegeOrUniversity", "name": "Mewar University" },
         { "@type": "CollegeOrUniversity", "name": "Bayero University Kano" }
       ],
+      "knowsAbout": [
+        "Trustworthy AI",
+        "WiFi Channel State Information Sensing",
+        "Contactless Health Monitoring",
+        "Federated Learning",
+        "Digital Twins",
+        "Medical Imaging Segmentation",
+        "Vision-Language Models",
+        "IoMT Security",
+        "IoT Botnet Detection"
+      ],
       "sameAs": [
-        "http://linkedin.com/in/binwakili/",
+        "https://www.linkedin.com/in/binwakili/",
         "https://github.com/Binwakil",
-        "https://scholar.google.com/citations?user=Yt2DrTYAAAAJ&hl=en"
+        "https://scholar.google.com/citations?user=Yt2DrTYAAAAJ&hl=en",
+        "https://orcid.org/0009-0002-5854-2227"
       ],
       "email": "mailto:awakili@towson.edu",
       "description": "Ph.D. candidate in Information Technology at Towson University building trustworthy, privacy-preserving AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security."
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: Selected Publications -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ScholarlyArticle",
+          "headline": "Breath as a Biomarker: A Survey of Contact and Contactless Applications and Approaches in Respiratory Monitoring",
+          "author": { "@id": "https://binwakil.github.io/#person" },
+          "datePublished": "2025",
+          "isPartOf": { "@type": "Periodical", "name": "Smart Health (Elsevier)" },
+          "url": "https://doi.org/10.1016/j.smhl.2025.100579"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "headline": "Advancing Machine Learning Strategies for Power Consumption-Based IoT Botnet Detection",
+          "author": { "@id": "https://binwakil.github.io/#person" },
+          "datePublished": "2025",
+          "isPartOf": { "@type": "Periodical", "name": "Sensors" },
+          "url": "https://doi.org/10.3390/s25247553"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "headline": "TwinSegNet: A Digital Twin-Enabled Federated Learning Framework for Brain Tumor Analysis",
+          "author": { "@id": "https://binwakil.github.io/#person" },
+          "datePublished": "2025",
+          "isPartOf": { "@type": "PublicationEvent", "name": "2025 IEEE Virtual Conference on Communications (VCC)" },
+          "url": "https://doi.org/10.1109/VCC67261.2025.11351199"
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "headline": "TumorVisNet: A Hybrid CNN+ViT Model for Enhanced Brain Tumor Segmentation",
+          "author": { "@id": "https://binwakil.github.io/#person" },
+          "datePublished": "2026",
+          "isPartOf": { "@type": "PublicationEvent", "name": "2026 IEEE/ACIS 24th International Conference on Software Engineering Research, Management and Applications (SERA)" }
+        }
+      ]
     }
     </script>
 

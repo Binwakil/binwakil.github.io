@@ -9,7 +9,7 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/binwakili/",
   scholar: "https://scholar.google.com/citations?user=Yt2DrTYAAAAJ&hl=en",
   orcid: "https://orcid.org/0009-0002-5854-2227",
-  cvFile: "/CV___Resume__Wakili (2).pdf",
+  cvFile: "/Almustapha-Wakili-CV.pdf",
 };
 
 export const about = `I am a Ph.D. candidate in Information Technology at Towson University and a member of the

@@ -12,6 +12,7 @@ import { AwardsSection } from "./components/AwardsSection";
 import { SkillsSection } from "./components/SkillsSection";
 import { Footer } from "./components/Footer";
 import { BackToTop } from "./components/BackToTop";
+import { ScrollReveal } from "./components/ScrollReveal";
 import { contact } from "./data/profile";
 
 function Portfolio() {
@@ -22,20 +23,21 @@ function Portfolio() {
         description="Personal portfolio of Almustapha Wakili, a Ph.D. candidate at Towson University specializing in trustworthy AI for smart and connected health: WiFi sensing, medical imaging, and IoMT security."
       />
       <Header />
-      <div className="container mx-auto max-w-4xl px-6 md:px-8 py-8 flex-1">
+      <main className="container mx-auto max-w-4xl px-6 md:px-8 py-8 flex-1">
         <Hero />
         <ResearchSection />
         <PublicationsSection />
         <ExperienceSection />
+        <TeachingSection />
         <NewsSection />
         <EducationSection />
-        <TeachingSection />
         <ProjectsSection />
         <AwardsSection />
         <SkillsSection />
-      </div>
+      </main>
       <Footer />
       <BackToTop />
+      <ScrollReveal />
     </div>
   );
 }
