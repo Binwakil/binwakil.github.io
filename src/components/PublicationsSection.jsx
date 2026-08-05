@@ -21,6 +21,12 @@ const citationText = (pub) =>
 
 const scholarSearchUrl = (title) => `https://scholar.google.com/scholar?q=${encodeURIComponent(title)}`;
 
+const ordinal = (n) => {
+  const s = ["th", "st", "nd", "rd"];
+  const v = n % 100;
+  return `${n}${s[(v - 20) % 10] || s[v] || s[0]}`;
+};
+
 const CopyCitationButton = ({ pub }) => {
   const [copied, setCopied] = useState(false);
 
@@ -53,11 +59,23 @@ const PublicationItem = ({ pub }) => {
     <li className="p-4 border border-gray-200 rounded-lg hover:shadow-md hover:border-gray-300 dark:border-gray-800 dark:hover:border-gray-700 dark:bg-gray-900/40 transition-all">
       <div className="flex items-start justify-between gap-3">
         <p className="font-medium text-gray-800 dark:text-gray-100">{pub.title}</p>
-        <span className={`shrink-0 text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full ${typeBadgeStyles[pub.type]}`}>
-          {pub.type}
-        </span>
+        <div className="flex shrink-0 items-center gap-1.5">
+          {pub.authorPosition === 1 && (
+            <span className="text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-gray-900">
+              1st Author
+            </span>
+          )}
+          <span className={`text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full ${typeBadgeStyles[pub.type]}`}>
+            {pub.type}
+          </span>
+        </div>
       </div>
-      <p className="text-sm text-gray-600 mt-1 dark:text-gray-400">{pub.authors}</p>
+      <p className="text-sm text-gray-600 mt-1 dark:text-gray-400">
+        {pub.authors}
+        {pub.authorPosition > 1 && (
+          <span className="text-gray-400 dark:text-gray-600"> · {ordinal(pub.authorPosition)} author</span>
+        )}
+      </p>
       <p className="text-sm text-gray-600 mt-1 italic dark:text-gray-400">
         {pub.venue}, {pub.year}
         {pub.status && ` — ${pub.status}`}
@@ -113,7 +131,9 @@ export const PublicationsSection = () => {
     return typeOrder
       .map((type) => ({
         type,
-        items: list.filter((p) => p.type === type).sort((a, b) => b.year - a.year),
+        items: list
+          .filter((p) => p.type === type)
+          .sort((a, b) => a.authorPosition - b.authorPosition || b.year - a.year),
       }))
       .filter((g) => g.items.length > 0);
   }, [showAll, activeTag, query]);

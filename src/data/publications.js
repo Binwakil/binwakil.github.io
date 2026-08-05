@@ -5,12 +5,15 @@
 
 // tags: "medical-imaging" | "wifi-sensing" | "security" | "computer-vision" | "other"
 // type: "Journal" | "Conference" | "Presented" | "Preprint"
+// authorPosition: Wakili's position in the byline (1 = first author). Used to sort each
+// list so first-author work leads, then second-author, etc.
 
 export const publications = [
   // ---- Journal Articles (published) ----
   {
     id: "breath-biomarker-2025",
     type: "Journal",
+    authorPosition: 1,
     tags: ["wifi-sensing"],
     title: "Breath as a Biomarker: A Survey of Contact and Contactless Applications and Approaches in Respiratory Monitoring",
     authors: "Wakili, A. A., Asaju, B. J., Jung, W.",
@@ -22,6 +25,7 @@ export const publications = [
   {
     id: "botnet-detection-2025",
     type: "Journal",
+    authorPosition: 1,
     tags: ["security"],
     title: "Advancing Machine Learning Strategies for Power Consumption-Based IoT Botnet Detection",
     authors: "Wakili, A. A., Guni, S., Khan, S. A., Yu, W., Jung, W.",
@@ -33,6 +37,7 @@ export const publications = [
   {
     id: "sars-cov2-vit-gnn-2025",
     type: "Journal",
+    authorPosition: 2,
     tags: ["medical-imaging", "computer-vision"],
     title: "Detecting SARS-CoV-2 in CT Scans Using Vision Transformer and Graph Neural Network",
     authors: "Amuda, K., Wakili, A. A., Amoo, T., Agbetu, L., Wang, Q., Feng, J.",
@@ -44,6 +49,7 @@ export const publications = [
   {
     id: "heavy-metals-2024",
     type: "Journal",
+    authorPosition: 8,
     tags: ["other"],
     title: "Tracking the Impact of Heavy Metals on Human Health and Ecological Environments in Complex Coastal Aquifers Using Improved Machine Learning Optimization",
     authors: "Jibrin, A. M., Abba, S. I., Usman, J., Al-Suwaiyan, M., Aldrees, A., Dan'azumi, S., Yassin, M. A., Wakili, A. A., Usman, A. G.",
@@ -55,6 +61,7 @@ export const publications = [
   {
     id: "climate-comm-2020",
     type: "Journal",
+    authorPosition: 1,
     tags: ["other"],
     title: "ICT Innovations for Climate Change Communication and Public Awareness",
     authors: "Wakili, A. A., Nasiru, L., Mukhtar, M. I.",
@@ -65,6 +72,7 @@ export const publications = [
   {
     id: "agile-qa-2020",
     type: "Journal",
+    authorPosition: 1,
     tags: ["other"],
     title: "Quality Assurance Practices in Agile Methodology",
     authors: "Wakili, A. A., Alhasan, L. N., Kamagata, A. H.",
@@ -75,6 +83,7 @@ export const publications = [
   {
     id: "data-mining-education-2021",
     type: "Journal",
+    authorPosition: 2,
     tags: ["other"],
     title: "Role of Data Mining in Nigerian Tertiary Educational Sector",
     authors: "Abdu, D., Wakili, A. A., Nasiru, L., Ubale, B.",
@@ -85,6 +94,7 @@ export const publications = [
   {
     id: "wireless-attenuation-2020",
     type: "Journal",
+    authorPosition: 3,
     tags: ["other"],
     title: "Attenuations in Wireless Radio Communication",
     authors: "Ado, A. M., Zubair, M. I., Wakili, A. A.",
@@ -97,6 +107,7 @@ export const publications = [
   {
     id: "twinsegnet-2025",
     type: "Conference",
+    authorPosition: 1,
     tags: ["medical-imaging"],
     title: "TwinSegNet: A Digital Twin-Enabled Federated Learning Framework for Brain Tumor Analysis",
     authors: "Wakili, A. A., Hussaini, A., Musa, A. A., Jung, W., Yu, W.",
@@ -109,6 +120,7 @@ export const publications = [
   {
     id: "bilstm-cnngru-har-2025",
     type: "Conference",
+    authorPosition: 1,
     tags: ["wifi-sensing"],
     title: "Evaluating BiLSTM and CNN+GRU Approaches for Human Activity Recognition Using WiFi CSI Data",
     authors: "Wakili, A. A., Asaju, B. J., Jung, W.",
@@ -119,6 +131,7 @@ export const publications = [
   {
     id: "african-wildlife-2026",
     type: "Conference",
+    authorPosition: 4,
     tags: ["computer-vision"],
     title: "Evaluating Deep Learning Models for African Wildlife Image Classification: From DenseNet to Vision Transformers",
     authors: "Aliyu, L., Muhammad, U., Ismail, B., Wakili, A., Yimam, S., Muhammad, S., Abdullahi, M.",
@@ -130,6 +143,7 @@ export const publications = [
   {
     id: "smart-inhaler-2025",
     type: "Conference",
+    authorPosition: 2,
     tags: ["security", "medical-imaging"],
     title: "Safeguarding Smart Inhaler Devices and Patient Privacy in Respiratory Health Monitoring",
     authors: "Asaju, B. J., Wakili, A. A., Barnett, M., Potter, L. N., Palmer, X.-L., Jung, W.",
@@ -141,6 +155,7 @@ export const publications = [
   {
     id: "coastal-wave-2025",
     type: "Conference",
+    authorPosition: 5,
     tags: ["other"],
     title: "Deep Learning with Optical Flow Attention for Coastal Wave Prediction",
     authors: "Kamagata, A. H., Jat, D. S., Paramasivam, S., Gamundani, A. M., Wakili, A. A.",
@@ -152,6 +167,7 @@ export const publications = [
   {
     id: "tumorvisnet-2026",
     type: "Conference",
+    authorPosition: 1,
     tags: ["medical-imaging"],
     title: "TumorVisNet: A Hybrid CNN+ViT Model for Enhanced Brain Tumor Segmentation",
     authors: "Wakili, A. A., Amuda, K., Ali, T., Zhang, L., Jung, W.",
@@ -162,6 +178,7 @@ export const publications = [
   {
     id: "iomv-security-2026",
     type: "Conference",
+    authorPosition: 4,
     tags: ["security", "medical-imaging"],
     title: "Cybersecurity for Internet of Medical Vehicles (IoMV): Mitigating Attacks and Protecting Data Infrastructures",
     authors: "Asaju, B. J., Amuda, K., Suleiman, R., Wakili, A. A., Jung, W.",
@@ -174,6 +191,7 @@ export const publications = [
   {
     id: "trustwificsi-2026",
     type: "Presented",
+    authorPosition: 1,
     tags: ["wifi-sensing", "security"],
     title: "TrustWiFiCSI: Trustworthy and Robust WiFi CSI-Based Human Activity Recognition Framework",
     authors: "Wakili, A. A., et al.",
@@ -185,6 +203,7 @@ export const publications = [
   {
     id: "trusttwincsi-2026",
     type: "Presented",
+    authorPosition: 1,
     tags: ["wifi-sensing", "security"],
     title: "TrustTwinCSI: Trust-Aware Digital Twin Personalization for Wi-Fi CSI-Based Respiratory Monitoring",
     authors: "Wakili, A., Guni, S., Dhital, D., Amuda, K., Aderonmu, S., Jung, W.",
@@ -196,6 +215,7 @@ export const publications = [
   {
     id: "secshield-2026",
     type: "Presented",
+    authorPosition: 3,
     tags: ["security"],
     title: "SecShield: A Privacy-Preserved Federated Learning Model to Detect Zero-Day Malware Attack",
     authors: "Dhital, D., Khan, S., Wakili, A., Guni, S., Jung, W.",
@@ -207,6 +227,7 @@ export const publications = [
   {
     id: "llm-cyber-threat-2025",
     type: "Presented",
+    authorPosition: 2,
     tags: ["security"],
     title: "LLM-Based Framework for Next-Generation Cyber Threat Detection",
     authors: "Hussaini, A., Wakili, A., Musa, U., Yu, W.",
@@ -220,6 +241,7 @@ export const publications = [
   {
     id: "lesionspeak-2026",
     type: "Preprint",
+    authorPosition: 1,
     tags: ["medical-imaging"],
     title: "LesionSpeak: Segmentation-Guided LoRA Adaptation of a Medical Vision-Language Model for Grounded Brain MRI Report Generation",
     authors: "Wakili, A. A., Adam, M., Akan, J., Zhang, L., Jung, W.",
@@ -231,6 +253,7 @@ export const publications = [
   {
     id: "fedlesionspeak-2026",
     type: "Preprint",
+    authorPosition: 1,
     tags: ["medical-imaging", "other"],
     title: "FedLesionSpeak: Federated LoRA Adaptation and a Digital-Twin Personalization Analysis for Brain MRI Report Generation",
     authors: "Wakili, A. A., Amuda, K., Ahmadijah, G., Zhang, L., Jung, W.",
