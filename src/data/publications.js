@@ -186,6 +186,18 @@ export const publications = [
     year: 2026,
     selected: false,
   },
+  {
+    id: "cpis-v2x-2026",
+    type: "Conference",
+    authorPosition: 2,
+    tags: ["security"],
+    title: "The Cyber-Physical Immune System: A Self-Healing V2X Framework for Global Defense and Healthcare",
+    authors: "Asaju, B. J., Wakili, A. A., Guni, S., Jung, W.",
+    venue: "Proceedings of the 21st International Conference on Cyber Warfare and Security (ICCWS)",
+    year: 2026,
+    doi: "10.34190/iccws.21.1.4516",
+    selected: false,
+  },
 
   // ---- Presented and Accepted Papers (proceedings/DOI pending — do not add figures or dates beyond this) ----
   {
