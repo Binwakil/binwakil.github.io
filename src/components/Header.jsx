@@ -42,8 +42,21 @@ export const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const openCVPreview = useCVPreview();
 
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (e) => e.key === "Escape" && setMenuOpen(false);
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [menuOpen]);
+
   return (
     <header className="border-b border-gray-200 bg-white/80 backdrop-blur sticky top-0 z-30 dark:border-gray-800 dark:bg-gray-950/80">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-gray-900 focus:px-3 focus:py-2 focus:text-sm focus:text-white dark:focus:bg-white dark:focus:text-gray-900"
+      >
+        Skip to main content
+      </a>
       <div className="container mx-auto max-w-4xl px-6 md:px-8 py-4 flex items-center justify-between">
         <a href="#about" className="font-bold text-gray-900 tracking-tight dark:text-white">
           {contact.name}
@@ -163,6 +176,8 @@ export const Hero = () => {
         <img
           src="/profile-photo.jpg"
           alt={contact.name}
+          width="176"
+          height="176"
           className="rounded-full w-32 h-32 sm:w-44 sm:h-44 object-cover ring-4 ring-white shadow-lg border border-gray-200 dark:border-gray-800 dark:ring-gray-900 flex-shrink-0"
         />
       </div>
