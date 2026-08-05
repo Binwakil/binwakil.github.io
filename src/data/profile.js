@@ -136,7 +136,7 @@ export const industryExperience = [
     place: "FlexiSaf Edusoft",
     location: "Nigeria",
     date: "2017 – 2018",
-    points: ["Supported implementation of education-management software, including client onboarding, product demonstrations, and user training."],
+    points: ["Contributed to implementing education-management software, including client onboarding, product demonstrations, and user training."],
   },
 ];
 
