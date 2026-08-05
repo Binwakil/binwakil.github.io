@@ -21,10 +21,17 @@ const citationText = (pub) =>
 
 const scholarSearchUrl = (title) => `https://scholar.google.com/scholar?q=${encodeURIComponent(title)}`;
 
-const ordinal = (n) => {
-  const s = ["th", "st", "nd", "rd"];
-  const v = n % 100;
-  return `${n}${s[(v - 20) % 10] || s[v] || s[0]}`;
+const AuthorsLine = ({ authors }) => {
+  const parts = authors.split(/(Wakili, A\.(?: A\.)?)/g);
+  return parts.map((part, i) =>
+    part.startsWith("Wakili") ? (
+      <strong key={i} className="font-semibold text-gray-700 dark:text-gray-300">
+        {part}
+      </strong>
+    ) : (
+      part
+    )
+  );
 };
 
 const CopyCitationButton = ({ pub }) => {
@@ -59,22 +66,12 @@ const PublicationItem = ({ pub }) => {
     <li className="p-4 border border-gray-200 rounded-lg hover:shadow-md hover:border-gray-300 dark:border-gray-800 dark:hover:border-gray-700 dark:bg-gray-900/40 transition-all">
       <div className="flex items-start justify-between gap-3">
         <p className="font-medium text-gray-800 dark:text-gray-100">{pub.title}</p>
-        <div className="flex shrink-0 items-center gap-1.5">
-          {pub.authorPosition === 1 && (
-            <span className="text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full bg-gray-900 text-white dark:bg-white dark:text-gray-900">
-              1st Author
-            </span>
-          )}
-          <span className={`text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full ${typeBadgeStyles[pub.type]}`}>
-            {pub.type}
-          </span>
-        </div>
+        <span className={`shrink-0 text-[11px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full ${typeBadgeStyles[pub.type]}`}>
+          {pub.type}
+        </span>
       </div>
       <p className="text-sm text-gray-600 mt-1 dark:text-gray-400">
-        {pub.authors}
-        {pub.authorPosition > 1 && (
-          <span className="text-gray-400 dark:text-gray-600"> · {ordinal(pub.authorPosition)} author</span>
-        )}
+        <AuthorsLine authors={pub.authors} />
       </p>
       <p className="text-sm text-gray-600 mt-1 italic dark:text-gray-400">
         {pub.venue}, {pub.year}
