@@ -53,7 +53,7 @@ export const education = [
     institution: "Mewar University",
     location: "Rajasthan, India",
     date: "2019 – 2021",
-    details: "First Division with Distinction; GPA: 3.96/4.0 (undergraduate-level coursework), 4.00/4.0 (graduate-level coursework).",
+    details: "First Division with Distinction; GPA: 3.98/4.0.",
   },
   {
     degree: "B.Sc. in Computer Science",
