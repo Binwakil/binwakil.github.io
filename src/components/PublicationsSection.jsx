@@ -3,6 +3,16 @@ import { publications, pillarLabels } from "../data/publications";
 import { LinkIcon, CodeIcon, ClipboardIcon, CheckIcon, SearchIcon } from "./Icons";
 
 const typeOrder = ["Journal", "Conference", "Presented", "Preprint"];
+
+// Primary sort within each type: WiFi sensing, then medical imaging / vision-language, then
+// IoMT security, then everything else. A publication's tier is its earliest match in this list.
+const topicTierOrder = ["wifi-sensing", "medical-imaging", "security"];
+const topicTier = (tags) => {
+  for (let i = 0; i < topicTierOrder.length; i++) {
+    if (tags.includes(topicTierOrder[i])) return i;
+  }
+  return topicTierOrder.length;
+};
 const typeLabels = {
   Journal: "Journal Articles",
   Conference: "Published Conference Papers",
@@ -130,7 +140,10 @@ export const PublicationsSection = () => {
         type,
         items: list
           .filter((p) => p.type === type)
-          .sort((a, b) => a.authorPosition - b.authorPosition || b.year - a.year),
+          .sort(
+            (a, b) =>
+              topicTier(a.tags) - topicTier(b.tags) || a.authorPosition - b.authorPosition || b.year - a.year
+          ),
       }))
       .filter((g) => g.items.length > 0);
   }, [showAll, activeTag, query]);
