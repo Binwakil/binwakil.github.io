@@ -79,7 +79,7 @@ export const researchExperience = [
     date: "Jan. 2024 – Present",
     points: [
       "Conducting doctoral research on non-invasive health monitoring using WiFi CSI, including breath classification and human activity recognition.",
-      "Developing hybrid CNN and Vision Transformer architectures for brain tumor segmentation, and exploring federated learning with digital-twin frameworks for privacy-preserving multi-institutional medical imaging.",
+      "Designing and evaluating deep learning architectures for medical imaging, including hybrid CNN-Vision Transformer segmentation models, LoRA-adapted vision-language models for automated MRI report generation, and federated learning with digital-twin frameworks for privacy-preserving multi-institutional analysis.",
       "Investigating LLM-based intrusion detection and power-consumption-based botnet detection for IoMT security.",
     ],
   },
