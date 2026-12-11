@@ -1,6 +1,6 @@
 // Mirrors the canonical CV source: 02-Application-Materials/Shared/Master-CV-LaTeX/publications.tex
 // and conferences.tex, reconciled against 03-Publications-and-Research/PUBLICATION-STATUS-REGISTER.md
-// (last verified 2026-08-01). Do not add items the register lists as excluded, and do not add
+// (last verified 2026-12-11). Do not add items the register lists as excluded, and do not add
 // DOIs, dates, or performance figures for anything the register marks "pending" or "unverified."
 
 // tags: "medical-imaging" | "wifi-sensing" | "security" | "computer-vision" | "other"
@@ -10,6 +10,18 @@
 
 export const publications = [
   // ---- Journal Articles (published) ----
+  {
+    id: "lesionspeak-2026",
+    type: "Journal",
+    authorPosition: 1,
+    tags: ["medical-imaging"],
+    title: "LesionSpeak: Segmentation-Guided LoRA Adaptation of a Vision-Language Model for Grounded Brain MRI Report Generation",
+    authors: "Wakili, A. A., Adam, M., Akan, J., Jo, S. Y., Zhang, L., Jung, W.",
+    venue: "Smart Health, 42:100734",
+    year: 2026,
+    doi: "10.1016/j.smhl.2026.100734",
+    selected: true,
+  },
   {
     id: "breath-biomarker-2025",
     type: "Journal",
@@ -173,6 +185,7 @@ export const publications = [
     authors: "Wakili, A. A., Amuda, K., Ali, T., Zhang, L., Jung, W.",
     venue: "2026 IEEE/ACIS 24th International Conference on Software Engineering Research, Management and Applications (SERA), pp. 345–350",
     year: 2026,
+    doi: "10.1109/SERA69989.2026.11618653",
     selected: true,
   },
   {
@@ -184,6 +197,7 @@ export const publications = [
     authors: "Asaju, B. J., Amuda, K., Suleiman, R., Wakili, A. A., Jung, W.",
     venue: "2026 IEEE/ACIS 24th International Conference on Software Engineering Research, Management and Applications (SERA), pp. 41–46",
     year: 2026,
+    doi: "10.1109/SERA69989.2026.11618675",
     selected: false,
   },
   {
@@ -214,26 +228,26 @@ export const publications = [
   },
   {
     id: "trusttwincsi-2026",
-    type: "Presented",
+    type: "Conference",
     authorPosition: 1,
     tags: ["wifi-sensing", "security"],
     title: "TrustTwinCSI: Trust-Aware Digital Twin Personalization for Wi-Fi CSI-Based Respiratory Monitoring",
-    authors: "Wakili, A., Guni, S., Dhital, D., Amuda, K., Aderonmu, S., Jung, W.",
-    venue: "3rd ISCC-IoT Workshop, 35th ICCCN, Honolulu, HI",
+    authors: "Wakili, A., Dhital, D., Amuda, K., Asaju, B. J., Aderonmu, S., Jung, W.",
+    venue: "2026 35th International Conference on Computer Communications and Networks (ICCCN)",
     year: 2026,
-    status: "Presented; proceedings/DOI pending",
+    doi: "10.1109/ICCCN69946.2026.11662906",
     selected: true,
   },
   {
     id: "secshield-2026",
-    type: "Presented",
+    type: "Conference",
     authorPosition: 3,
     tags: ["security"],
     title: "SecShield: A Privacy-Preserved Federated Learning Model to Detect Zero-Day Malware Attack",
     authors: "Dhital, D., Khan, S., Wakili, A., Guni, S., Jung, W.",
-    venue: "15th IoTSPT Workshop, 35th ICCCN, Honolulu, HI",
+    venue: "2026 35th International Conference on Computer Communications and Networks (ICCCN)",
     year: 2026,
-    status: "Presented; proceedings/DOI pending",
+    doi: "10.1109/ICCCN69946.2026.11662719",
     selected: true,
   },
   {
@@ -251,24 +265,24 @@ export const publications = [
 
   // ---- Under Review and Preprints ----
   {
-    id: "lesionspeak-2026",
-    type: "Preprint",
-    authorPosition: 1,
-    tags: ["medical-imaging"],
-    title: "LesionSpeak: Segmentation-Guided LoRA Adaptation of a Medical Vision-Language Model for Grounded Brain MRI Report Generation",
-    authors: "Wakili, A. A., Adam, M., Akan, J., Zhang, L., Jung, W.",
-    venue: "Smart Health (Elsevier)",
-    year: 2026,
-    status: "Under Review",
-    selected: true,
-  },
-  {
     id: "fedlesionspeak-2026",
     type: "Preprint",
     authorPosition: 1,
     tags: ["medical-imaging", "other"],
     title: "FedLesionSpeak: Federated LoRA Adaptation and a Digital-Twin Personalization Analysis for Brain MRI Report Generation",
     authors: "Wakili, A. A., Amuda, K., Ahmadijah, G., Zhang, L., Jung, W.",
+    venue: "IEEE Journal of Biomedical and Health Informatics (JBHI)",
+    year: 2026,
+    status: "Under Review",
+    selected: true,
+  },
+  {
+    id: "tumortrace-2026",
+    type: "Preprint",
+    authorPosition: 1,
+    tags: ["medical-imaging"],
+    title: "TumorTrace: A Responsible AI Decision Support for Evidence-Governed Brain Tumor Reporting",
+    authors: "Wakili, A. A., Abdulrashid, I., Zhang, L., Jung, W., Delen, D.",
     venue: "IEEE Journal of Biomedical and Health Informatics (JBHI)",
     year: 2026,
     status: "Under Review",

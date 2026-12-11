@@ -1,8 +1,11 @@
 export const news = [
+  { date: "Dec. 2026", text: "LesionSpeak published in Smart Health, volume 42, article 100734, advancing grounded brain MRI report generation with segmentation-guided LoRA adaptation." },
+  { date: "Dec. 2026", text: "TumorTrace, an evidence-governed brain tumor reporting framework, entered peer review at IEEE JBHI." },
+  { date: "Dec. 2026", text: "Documented 22 completed or reviewer-confirmed peer-review assignments across 21 manuscript records and 15 completed journal venues." },
+  { date: "Nov. 2026", text: "TrustTwinCSI and SecShield published in the IEEE ICCCN 2026 proceedings." },
   { date: "2026", text: "Refreshed this website's design: dark mode, scroll-aware navigation, and a clearer publications layout." },
   { date: "2026", text: "TumorVisNet (brain tumor segmentation) and \"Cybersecurity for Internet of Medical Vehicles (IoMV)\" published in the proceedings of IEEE/ACIS SERA 2026." },
-  { date: "2026", text: "SecShield (privacy-preserved federated learning for zero-day malware detection) and TrustTwinCSI (digital-twin personalization for WiFi CSI respiratory monitoring) presented at ICCCN 2026, Honolulu, HI." },
-  { date: "2026", text: "LesionSpeak (brain MRI report generation) and FedLesionSpeak (federated extension) submitted for review to Smart Health (Elsevier) and IEEE JBHI, respectively." },
+  { date: "2026", text: "FedLesionSpeak, a federated LoRA framework for brain MRI report generation, submitted for review to IEEE JBHI." },
   { date: "2025 – Present", text: "Lead Organizer, Google Developer Groups (GDG) on Campus, Towson University." },
   { date: "2025", text: "TumorVisNet poster accepted for an AACR Special Conference." },
   { date: "2025", text: "“Safeguarding Smart Inhaler Devices and Patient Privacy” published at ICCWS 2025." },

@@ -1,6 +1,6 @@
 export const contact = {
   name: "Almustapha Wakili",
-  role: "Ph.D. Candidate, Computer and Information Technology",
+  role: "Ph.D. Candidate, Information Technology (Computer Science Track)",
   institution: "Towson University",
   tagline:
     "Building trustworthy, privacy-preserving AI for smart and connected health: from WiFi sensing to medical imaging to IoMT security.",
@@ -42,7 +42,7 @@ export const researchPillars = [
 
 export const education = [
   {
-    degree: "Ph.D. in Computer and Information Technology",
+    degree: "Ph.D. in Information Technology, Computer Science Track",
     institution: "Towson University",
     location: "Maryland, USA",
     date: "2024 – 2028 (Expected May 2028)",
@@ -184,10 +184,11 @@ export const academicService = [
 ];
 
 export const peerReview = [
-  { outlet: "Scientific Reports (Springer Nature)", date: "2025 – Present", details: "Springer Nature Reviewer Certificate, Dec. 2025." },
-  { outlet: "IEEE Sensors Letters", date: "2025 – Present" },
-  { outlet: "Elsevier Smart Health", date: "2026 – Present" },
-  { outlet: "Sule Lamido University Journal of Science and Technology (SLUJST)", date: "2023 – Present" },
+  { outlet: "22 completed or reviewer-confirmed assignments", date: "2025 to Present", details: "21 manuscript records across 15 completed journal venues and six publishers." },
+  { outlet: "Elsevier journals", date: "2026 to Present", details: "Smart Health, Computer Methods and Programs in Biomedicine, Informatics in Medicine Unlocked, Digital Engineering, and Knowledge-Based Systems." },
+  { outlet: "Frontiers journals", date: "2026 to Present", details: "Bioengineering and Biotechnology, Digital Health, Physics, Computational Neuroscience, and Medicine." },
+  { outlet: "IEEE and Springer Nature", date: "2025 to Present", details: "IEEE Sensors Letters, Scientific Reports, and Medical & Biological Engineering & Computing." },
+  { outlet: "Additional venues", date: "2023 to Present", details: "Computer Modeling in Engineering & Sciences and the Sule Lamido University Journal of Science and Technology." },
 ];
 
 export const awards = [
