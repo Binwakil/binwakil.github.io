@@ -1,13 +1,22 @@
 {
   "name": "Almustapha Wakili — AI Researcher",
   "short_name": "A. Wakili",
-  "description": "Ph.D. candidate at Towson University researching trustworthy AI for smart and connected health.",
+  "description": "Ph.D. researcher at Towson University building trustworthy AI for smart and connected health.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#030712",
   "icons": [
-    { "src": "/profile-photo.jpg", "sizes": "192x192", "type": "image/jpeg" },
-    { "src": "/profile-photo.jpg", "sizes": "512x512", "type": "image/jpeg" }
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }

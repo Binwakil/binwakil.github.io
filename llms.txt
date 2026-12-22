@@ -1,0 +1,29 @@
+# Almustapha Wakili
+
+> Ph.D. researcher in Information Technology (Computer Science track) at Towson University, Maryland, USA, in the Smart Cities Lab advised by Dr. Woosub Jung. Lecturer II at Bayero University Kano, Nigeria. Research: trustworthy, privacy-preserving AI for smart and connected health.
+
+## Research areas
+- Contactless health monitoring with WiFi channel-state information (CSI): respiration and human activity recognition
+- Privacy-preserving medical imaging: federated learning and digital twins for brain tumor segmentation
+- Vision-language models and LoRA adaptation for grounded brain MRI report generation
+- Security for the Internet of Medical Things (IoMT) and cyber-physical systems
+
+## Selected work
+- LesionSpeak (Smart Health, 2026): segmentation-guided LoRA adaptation of a vision-language model for brain MRI report generation
+- TrustTwinCSI (IEEE ICCCN 2026): trust-aware digital-twin personalization for WiFi CSI respiratory monitoring
+- TwinSegNet (IEEE VCC 2025): digital-twin-enabled federated learning for brain tumor analysis
+- TumorVisNet (IEEE/ACIS SERA 2026): hybrid CNN+ViT brain tumor segmentation
+- Breath as a Biomarker (Smart Health, 2025): survey of contact and contactless respiratory monitoring
+
+## Teaching and community
+- Adjunct Faculty, Towson University (2024–present): ITEC 315 Database Management Systems; ITEC 451 Advanced Data Management & Analysis
+- Lecturer II, Bayero University Kano: object-oriented programming (Java), Android development, operating systems
+- Lead Organizer, GDG on Campus Towson University; speaker at Build with AI and Google ADK workshops (2026)
+
+## Links
+- Website: https://binwakil.github.io/
+- CV (PDF): https://binwakil.github.io/Almustapha-Wakili-CV.pdf
+- Google Scholar: https://scholar.google.com/citations?user=Yt2DrTYAAAAJ
+- ORCID: https://orcid.org/0009-0002-5854-2227
+- GitHub: https://github.com/Binwakil
+- LinkedIn: https://www.linkedin.com/in/binwakili/
